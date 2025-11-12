@@ -105,11 +105,11 @@ class AirPlayPlayer(Player):
     @cached_property
     def protocol(self) -> StreamingProtocol:
         """Get the streaming protocol to use for this player."""
-        protocol_value = self.config.get_value(CONF_AIRPLAY_PROTOCOL)
+        #protocol_value = self.config.get_value(CONF_AIRPLAY_PROTOCOL)
         # Convert integer value to StreamingProtocol enum
-        if protocol_value == 2:
-            return StreamingProtocol.AIRPLAY2
-        return StreamingProtocol.RAOP
+        #if protocol_value == 2:
+        return StreamingProtocol.AIRPLAY2
+        #return StreamingProtocol.RAOP
 
     @property
     def available(self) -> bool:
